@@ -62,7 +62,7 @@ function balas_(o) {
           </div></li>`}).join("")}</ul>`:""}
       ${a.length&&!Z()?`<div class="sheet-scroll" style="max-height:none;border-top:0"><table class="sheet dok-sheet">
         <colgroup><col style="width:44px"><col style="width:220px"><col style="width:90px"><col style="width:70px"><col style="width:200px"><col style="width:150px"><col style="width:200px"></colgroup>
-        <thead><tr><th class="rn"></th><th>Tanggal</th><th style="text-align:right">Barang</th><th style="text-align:right">Foto</th><th>Keperluan</th><th>Pemakai</th><th></th></tr></thead>
+        <thead><tr><th class="rn"></th><th>Tanggal</th><th style="text-align:right">Barang</th><th style="text-align:right">Foto</th><th>Keperluan</th><th>Petugas</th><th></th></tr></thead>
         <tbody>${a.map((i,e)=>{const s=wa(i.tanggal),u=n(i);return`<tr data-buka="${i.id}">
           <td class="rn">${e+1}</td>
           <td><strong>${N(s?Ea(s):"Tanpa tanggal")}</strong></td>
@@ -98,7 +98,7 @@ function balas_(o) {
     <section class="kartu tanpa-pad">
       <table class="sheet info-sheet"><tbody>
         <tr><th>Tanggal</th><td><input type="date" id="fTanggal" value="${N(a.tanggal)}"></td>
-            <th>Pemakai</th><td><input id="fPetugas" data-saran="dlPetugas" value="${N(a.petugas)}" placeholder="Nama pemakai / pencatat"></td></tr>
+            <th>Petugas</th><td><input id="fPetugas" data-saran="dlPetugas" value="${N(a.petugas)}" placeholder="Nama petugas"></td></tr>
         ${l.tampilkanNomor?`<tr><th>Nomor urut</th><td colspan="3"><input id="fNomor" inputmode="numeric" value="${N(a.nomorUrut)}" placeholder="mis. 12"></td></tr>`:""}
         <tr><th>Tanda tangan</th><td colspan="3" class="ttd-sel">${nt(a)}</td></tr>
         <tr><th>Catatan</th><td colspan="3"><input id="fCatatan" value="${N(a.catatan)}" placeholder="Opsional, tampil di bawah ringkasan per keperluan"></td></tr>
@@ -276,7 +276,7 @@ function balas_(o) {
 
     <section class="kartu">
       <h2>Penanda tangan</h2>
-      <p class="redup">Bawaan: hanya satu penanda tangan. Judul kolomnya bisa diganti di "Kolom 1: keterangan" dan "Kolom 1: jabatan" (mis. Dibuat oleh, / Pengguna Barang). Namanya diambil dari Pemakai di tiap dokumen, tanda tangannya diupload di halaman dokumen.</p>
+      <p class="redup">Bawaan: hanya satu penanda tangan. Judul kolomnya bisa diganti di "Kolom 1: keterangan" dan "Kolom 1: jabatan" (mis. Dibuat oleh, / Pengguna Barang). Namanya diambil dari Petugas di tiap dokumen, tanda tangannya diupload di halaman dokumen.</p>
       <label class="cek" style="margin-bottom:10px"><input type="checkbox" id="cTtdLengkap" ${l.ttdLengkap?"checked":""}> Tampilkan juga kolom 2–4 (Ahli Gizi, Akuntan, Kepala SPPG)</label>
       <div class="kisi">
         ${a("peran1","Kolom 1: keterangan")}${a("jabatan1","Kolom 1: jabatan")}
